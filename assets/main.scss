@@ -1,0 +1,529 @@
+---
+---
+@import "minima";
+
+/* Rakheja Lab visual theme.
+   Keep the Minima import above, and put custom styles below it.
+   Palette, typography and spacing are defined in one place. */
+
+:root {
+  --lab-navy: #13294b;
+  --lab-orange: #e84a27;
+  --lab-orange-text: #b43d20;
+  --lab-ink: #233249;
+  --lab-muted: #536478;
+  --lab-link: #1e527e;
+  --lab-line: #dce3eb;
+  --lab-light: #f3f6f9;
+  --lab-white: #ffffff;
+  --lab-width: 1120px;
+}
+
+/* Global typography and reading width */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--lab-ink);
+  background: var(--lab-white);
+}
+
+.wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--lab-width);
+  padding: 0 32px;
+}
+
+h1, h2, h3, h4 {
+  color: var(--lab-navy);
+  font-weight: 650;
+}
+
+a, a:visited {
+  color: var(--lab-link);
+}
+
+a:hover {
+  color: var(--lab-orange-text);
+  text-decoration: underline;
+}
+
+a:focus-visible,
+.site-nav input:focus-visible + label {
+  outline: 2px solid var(--lab-orange);
+  outline-offset: 4px;
+}
+
+/* Navigation: use Minima's existing mobile-menu control. */
+.site-header {
+  background: var(--lab-navy);
+  border-top: 4px solid var(--lab-orange);
+  border-bottom: 0;
+  min-height: 76px;
+  position: relative;
+  z-index: 10;
+}
+
+.site-header > .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 76px;
+}
+
+.site-header > .wrapper::after {
+  display: none;
+}
+
+.site-title,
+.site-title:visited {
+  float: none;
+  color: var(--lab-white);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.site-title:hover {
+  color: var(--lab-white);
+  text-decoration: none;
+}
+
+.site-nav {
+  float: none;
+  line-height: 1.3;
+}
+
+.site-nav .trigger {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.site-nav .page-link,
+.site-nav .page-link:visited {
+  color: var(--lab-white);
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+  white-space: nowrap;
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav .page-link:not(:last-child) {
+  margin-right: 0;
+}
+
+.site-nav .page-link:hover {
+  border-bottom-color: var(--lab-orange);
+  text-decoration: none;
+}
+
+/* Consistent page headings; the content remains Markdown. */
+.page-content {
+  padding: 44px 0 64px;
+}
+
+.post-header {
+  margin: 0 0 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--lab-line);
+}
+
+.post-title {
+  font-size: 44px;
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  font-weight: 680;
+  margin: 0;
+}
+
+.post-header::after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 48px;
+  margin-top: 18px;
+  background: var(--lab-orange);
+}
+
+.post-content {
+  margin-bottom: 0;
+}
+
+.post-content h2 {
+  font-size: 27px;
+  line-height: 1.25;
+  margin: 42px 0 16px;
+  letter-spacing: -0.022em;
+}
+
+.post-content h3 {
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 26px 0 9px;
+  letter-spacing: -0.01em;
+}
+
+.post-content h4 {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.post-content p {
+  margin: 0 0 16px;
+  max-width: 82ch;
+}
+
+.post-content ul,
+.post-content ol {
+  margin-left: 1.35em;
+}
+
+.post-content li {
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.post-content li::marker {
+  color: var(--lab-orange-text);
+}
+
+.post-content hr {
+  border: 0;
+  border-top: 1px solid var(--lab-line);
+  margin: 32px 0;
+}
+
+.post-content table {
+  font-size: 15px;
+  border: 1px solid var(--lab-line);
+  line-height: 1.55;
+}
+
+.post-content table th {
+  color: var(--lab-white);
+  background: var(--lab-navy);
+  font-weight: 600;
+  border: 1px solid var(--lab-navy);
+}
+
+.post-content table td {
+  border: 1px solid var(--lab-line);
+}
+
+.post-content table tr:nth-child(even) {
+  background: var(--lab-light);
+}
+
+.post-content img {
+  height: auto;
+  max-width: 100%;
+}
+
+/* Homepage components. The new index.md uses these classes. */
+.lab-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 38px;
+  align-items: start;
+  margin: 30px 0 48px;
+}
+
+.lab-affiliation {
+  color: var(--lab-muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  margin: 0 0 13px;
+}
+
+.lab-intro .lab-lead {
+  font-size: 23px;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--lab-navy);
+  margin: 0 0 18px;
+}
+
+.lab-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.lab-actions a {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid var(--lab-navy);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--lab-navy);
+}
+
+.lab-actions a:first-child {
+  background: var(--lab-navy);
+  color: var(--lab-white);
+}
+
+.lab-actions a:hover {
+  text-decoration: underline;
+  border-color: var(--lab-orange);
+}
+
+.lab-method {
+  background: var(--lab-navy);
+  border-top: 4px solid var(--lab-orange);
+  color: var(--lab-white);
+  border-radius: 5px;
+  padding: 22px;
+}
+
+.lab-method h2 {
+  color: var(--lab-white);
+  font-size: 21px;
+  margin: 0 0 16px;
+}
+
+.lab-method-step {
+  background: #233d62;
+  border: 1px solid #526b89;
+  border-radius: 4px;
+  padding: 11px 13px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.lab-method-step strong {
+  display: block;
+  font-size: 15px;
+  color: var(--lab-white);
+}
+
+.lab-method-step span {
+  display: block;
+  font-size: 13px;
+  color: #e3ebf5;
+  margin-top: 3px;
+}
+
+.lab-method-arrow {
+  display: block;
+  text-align: center;
+  line-height: 1.4;
+  color: #ffb09d;
+  margin: 2px 0;
+}
+
+.lab-research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0 42px;
+}
+
+.lab-research-card {
+  padding: 20px 23px;
+  border: 1px solid var(--lab-line);
+  border-left: 4px solid var(--lab-orange);
+  border-radius: 4px;
+  background: var(--lab-light);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.lab-research-card h3 {
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.lab-research-card p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.lab-research-card a {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+.lab-contact {
+  border-top: 1px solid var(--lab-line);
+  margin-top: 40px;
+  padding-top: 22px;
+}
+
+.lab-contact h2 {
+  margin-top: 0;
+}
+
+/* Footer and responsive layout */
+.site-footer {
+  background: var(--lab-light);
+  border-top: 1px solid var(--lab-line);
+  padding: 30px 0;
+}
+
+.footer-heading {
+  color: var(--lab-navy);
+  font-size: 19px;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.footer-col-wrapper {
+  color: var(--lab-muted);
+  font-size: 14px;
+}
+
+@media screen and (max-width: 880px) {
+  .wrapper {
+    padding: 0 23px;
+  }
+
+  .site-header > .wrapper {
+    min-height: 66px;
+    display: block;
+    padding-top: 17px;
+    padding-bottom: 14px;
+  }
+
+  .site-header {
+    min-height: 66px;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 12px;
+    right: 22px;
+    max-width: calc(100% - 44px);
+    background: var(--lab-navy);
+    border: 1px solid #71849d;
+    border-radius: 4px;
+    text-align: right;
+    line-height: 1.35;
+  }
+
+  .site-nav label[for="nav-trigger"] {
+    display: block;
+    float: right;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+  }
+
+  .site-nav .menu-icon {
+    display: block;
+    float: right;
+    width: 38px;
+    height: 28px;
+    padding-top: 10px;
+    line-height: 0;
+    text-align: center;
+  }
+
+  .site-nav .menu-icon > svg {
+    fill: var(--lab-white);
+  }
+
+  .site-nav .nav-trigger {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .site-nav input ~ .trigger {
+    display: none;
+    clear: both;
+  }
+
+  .site-nav input:checked ~ .trigger {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 3px 10px 9px;
+  }
+
+  .site-nav .page-link,
+  .site-nav .page-link:not(:last-child) {
+    display: block;
+    margin: 0;
+    padding: 9px 10px;
+  }
+
+  .post-title {
+    font-size: 37px;
+  }
+
+  .page-content {
+    padding-top: 34px;
+  }
+
+  .lab-intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-bottom: 34px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .wrapper {
+    padding: 0 18px;
+  }
+
+  .site-nav {
+    right: 17px;
+  }
+
+  .site-title {
+    font-size: 24px;
+  }
+
+  .post-title {
+    font-size: 32px;
+  }
+
+  .post-content h2 {
+    font-size: 24px;
+  }
+
+  .lab-intro .lab-lead {
+    font-size: 21px;
+  }
+
+  .lab-research-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .lab-method,
+  .lab-research-card {
+    padding: 17px;
+  }
+
+  .post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
