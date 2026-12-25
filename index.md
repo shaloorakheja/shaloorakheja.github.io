@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Computational Electronics and Device Physics
