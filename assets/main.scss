@@ -508,16 +508,14 @@ a:focus-visible,
     font-size: 21px;
   }
 
-  .lab-research-grid {
-    grid-template-columns: 1fr;
-    gap: 13px;
-  }
+ .lab-research-grid {
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
 
-  .lab-method,
-  .lab-research-card {
-    padding: 17px;
-  }
-
+.lab-method {
+  padding: 17px;
+}
   .post-content table {
     display: block;
     max-width: 100%;
