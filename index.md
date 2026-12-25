@@ -1,71 +1,74 @@
+
 ---
 layout: page
 title: Computational Electronics and Device Physics
 permalink: /
 ---
 
-Welcome to the Rakheja Lab at the University of Illinois
-Urbana-Champaign.
-
-## Research Vision
-
-Our research seeks to understand, predict, and engineer
-electronic phenomena in emerging materials and nanoscale
-devices through physics-based computational modeling.
-
-We develop predictive models that connect fundamental
-materials physics, carrier transport, and device operation
-to the design of high-performance and energy-efficient
-electronic technologies.
-
-Our work bridges multiple physical scales and aims to
-strengthen the connection between materials discovery,
-device innovation, and circuit and system design.
+<div class="lab-intro">
+  <div>
+    <p class="lab-affiliation">University of Illinois Urbana-Champaign · Electrical and Computer Engineering</p>
+    <p class="lab-lead">Predictive modeling to understand, engineer, and advance electronic technologies.</p>
+    <p>Our research connects fundamental materials physics, carrier transport, and device operation to the design of high-performance and energy-efficient electronics.</p>
+    <p>We develop physics-based computational frameworks that reveal new operating principles, guide experiments, and bridge materials discovery, device innovation, and circuit and system design.</p>
+    <div class="lab-actions">
+      <a href="/research/">Explore our research</a>
+      <a href="/people/#joining-our-group">Join our group</a>
+    </div>
+  </div>
+  <div class="lab-method">
+    <h2>From materials to circuits</h2>
+    <div class="lab-method-step">
+      <strong>Microscopic materials physics</strong>
+      <span>Electronic structure · Scattering · Ferroic phenomena</span>
+    </div>
+    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <div class="lab-method-step">
+      <strong>Transport &amp; device physics</strong>
+      <span>Quantum transport · Kinetic modeling · Electrothermal physics</span>
+    </div>
+    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <div class="lab-method-step">
+      <strong>Predictive device modeling</strong>
+      <span>Multiphysics simulation · Compact models</span>
+    </div>
+    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <div class="lab-method-step">
+      <strong>Technology–device–circuit co-design</strong>
+      <span>Performance · Energy efficiency · Emerging functionality</span>
+    </div>
+  </div>
+</div>
 
 ## Research Directions
 
-### Quantum and Nanoscale Electronic Transport
+<div class="lab-research-grid">
+  <div class="lab-research-card">
+    <h3>Quantum &amp; Nanoscale Electronic Transport</h3>
+    <p>Quantum and semiclassical transport in low-dimensional materials, strain engineering, carrier injection, and nanoscale electronic phenomena.</p>
+    <a href="/research/#1-quantum-and-nanoscale-electronic-transport">Learn more</a>
+  </div>
+  <div class="lab-research-card">
+    <h3>High-Performance Semiconductor Devices</h3>
+    <p>Physics-based modeling of wide-bandgap devices, nonequilibrium carrier and phonon transport, RF performance, and reliability.</p>
+    <a href="/research/#2-high-performance-semiconductor-devices">Learn more</a>
+  </div>
+  <div class="lab-research-card">
+    <h3>Ferroic Materials &amp; Emerging Memory</h3>
+    <p>Polarization and magnetization dynamics, stochastic switching, and emerging devices for memory, logic, and unconventional computing.</p>
+    <a href="/research/#3-ferroic-materials-and-emerging-memory-devices">Learn more</a>
+  </div>
+  <div class="lab-research-card">
+    <h3>Multiscale Modeling &amp; Technology Co-Design</h3>
+    <p>Predictive device simulation, compact modeling, scientific computing, and technology–device–circuit optimization.</p>
+    <a href="/research/#4-multiscale-modeling-and-technology-co-design">Learn more</a>
+  </div>
+</div>
 
-Quantum and semiclassical transport in low-dimensional
-materials and nanoscale structures, with an emphasis on
-emerging electronic phenomena and device functionalities.
-
-### High-Performance Semiconductor Devices
-
-Physics-based modeling of wide-bandgap semiconductor
-devices for high-frequency and high-power applications,
-including nonequilibrium carrier transport, electrothermal
-effects, and device reliability.
-
-### Ferroic Materials and Emerging Memory Devices
-
-Computational modeling of polarization and magnetization
-dynamics, stochastic switching phenomena, and emerging
-devices for memory, logic, and neuromorphic computing.
-
-### Multiscale Modeling and Technology Co-Design
-
-Development of predictive simulation frameworks and compact
-device models that connect microscopic physical phenomena
-to device characteristics and technology-device-circuit
-co-design.
-
-## Our Computational Approach
-
-Our research spans multiple levels of physical abstraction:
-
-- Electronic structure and microscopic material properties
-- Quantum and semiclassical carrier transport
-- Multiphysics device modeling and simulation
-- Compact device modeling and parameter extraction
-- Technology-device-circuit co-design and optimization
-
-## Contact
-
-**Shaloo Rakheja**  
-Associate Professor  
-Department of Electrical and Computer Engineering  
-University of Illinois Urbana-Champaign  
-
-[Email](mailto:rakheja@illinois.edu) |
-[University Faculty Profile](https://ece.illinois.edu/about/directory/faculty/rakheja)
+<div class="lab-contact">
+  <h2>Contact</h2>
+  <p><strong>Shaloo Rakheja</strong><br>
+  Associate Professor of Electrical and Computer Engineering<br>
+  University of Illinois Urbana-Champaign</p>
+  <p><a href="mailto:rakheja@illinois.edu">Email</a> · <a href="https://ece.illinois.edu/about/directory/faculty/rakheja">University faculty profile</a></p>
+</div>
