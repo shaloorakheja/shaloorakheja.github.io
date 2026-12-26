@@ -8,6 +8,48 @@ permalink: /teaching/
 .post-content h3 {
   color: #E84A27;
 }
+
+.lab-course-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  align-items: start;
+  gap: 28px;
+  margin: 0 0 2rem;
+}
+
+.post-content .lab-course-figure {
+  width: 100%;
+  max-width: 300px;
+  margin: 0;
+  justify-self: end;
+}
+
+.post-content .lab-course-figure img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0;
+}
+
+.post-content .lab-course-figure figcaption {
+  color: #536478;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 8px 0 0;
+  text-align: left;
+}
+
+@media screen and (max-width: 700px) {
+  .lab-course-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .post-content .lab-course-figure {
+    justify-self: start;
+  }
+}
 </style>
 
 ## Teaching Philosophy
@@ -34,60 +76,57 @@ understanding.
 
 ### ECE 441 — Physics and Modeling of Semiconductor Devices
 
-*Advanced undergraduate course · Course director*
-
-Connects semiconductor physics to the operating principles
-and mathematical models of electronic devices, with an
-emphasis on physical intuition and predictive modeling.
-
-Topics include carrier statistics and transport, semiconductor
-junctions, MOS electrostatics, transistor operation,
-high-injection effects, short-channel behavior, and
-quasi-ballistic transport.
-
-Analytical modeling is complemented by computational
-problem-solving using MATLAB and Python.
-
-[Course information](https://courses.illinois.edu/schedule/terms/ECE/441/)
+<div class="lab-course-feature">
+  <div class="lab-course-copy">
+    <p><em>Advanced undergraduate course · Course director</em></p>
+    <p>Connects semiconductor physics to the operating principles and mathematical models of electronic devices, with an emphasis on physical intuition and predictive modeling.</p>
+    <p>Topics include carrier statistics and transport, semiconductor junctions, MOS electrostatics, transistor operation, high-injection effects, short-channel behavior, and quasi-ballistic transport.</p>
+    <p>Analytical modeling is complemented by computational problem-solving using MATLAB and Python.</p>
+    <p><a href="https://courses.illinois.edu/schedule/terms/ECE/441/">Course information</a></p>
+  </div>
+  <figure class="lab-course-figure">
+    <a href="{{ '/assets/teaching-figures/ece441.webp' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/assets/teaching-figures/ece441.webp' | relative_url }}" alt="ECE 441: p–n junction, bipolar transistor, MOSFET, and voltage-controlled carrier injection over a barrier." width="300" height="300" loading="lazy" decoding="async">
+    </a>
+    <figcaption>For ideal thermally activated transport near 300 K, a 60 mV decrease in barrier potential increases current by approximately a factor of ten.</figcaption>
+  </figure>
+</div>
 
 ### ECE 535 — Theory of Semiconductors and Semiconductor Devices
 
-*Graduate course · Course director*
-
-Develops the theoretical foundations of electronic transport
-and semiconductor device physics, connecting quantum
-mechanics and condensed matter physics to nanoscale
-electronic phenomena.
-
-Topics include electronic structure, carrier statistics,
-scattering theory, Fermi's golden rule, Boltzmann and
-Landauer transport, phonon and heat transport, and
-ballistic device operation.
-
-Computational assignments translate fundamental physical
-principles into quantitative transport models.
-
-[Course information](https://ece.illinois.edu/academics/courses/ECE535)
+<div class="lab-course-feature">
+  <div class="lab-course-copy">
+    <p><em>Graduate course · Course director</em></p>
+    <p>Develops the theoretical foundations of electronic transport and semiconductor device physics, connecting quantum mechanics and condensed matter physics to nanoscale electronic phenomena.</p>
+    <p>Topics include electronic structure, carrier statistics, scattering theory, Fermi's golden rule, Boltzmann and Landauer transport, phonon and heat transport, and ballistic device operation.</p>
+    <p>Computational assignments translate fundamental physical principles into quantitative transport models.</p>
+    <p><a href="https://ece.illinois.edu/academics/courses/ECE535">Course information</a></p>
+  </div>
+  <figure class="lab-course-figure">
+    <a href="{{ '/assets/teaching-figures/ece535.webp' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/assets/teaching-figures/ece535.webp' | relative_url }}" alt="ECE 535: phonon emission and absorption, the Boltzmann transport equation, high-field GaAs transport, and ballistic transport." width="300" height="300" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Conceptual illustrations of carrier scattering, GaAs high-field transport, and the ballistic limit. The velocity–field curve is schematic.</figcaption>
+  </figure>
+</div>
 
 ### ECE 498 — Modeling and Simulation of RF Devices
 
-*Project-based course · First offered in Spring 2026*
-
-Bridges semiconductor device physics, physics-based compact
-modeling, and radio-frequency circuit design through
-integrated simulation projects.
-
-Students investigate high-electron-mobility transistors
-(HEMTs) using device-level TCAD, Verilog-A compact modeling,
-DC and RF characterization, electrothermal analysis,
-and circuit-level simulations.
-
-The course introduces industry-standard tools including
-Synopsys Sentaurus TCAD and Keysight ADS, while emphasizing
-model calibration, technical communication, and independent
-troubleshooting.
-
-[Course information — Spring 2026](https://courses.illinois.edu/schedule/2026/spring/ECE/498)
+<div class="lab-course-feature">
+  <div class="lab-course-copy">
+    <p><em>Project-based course · First offered in Spring 2026</em></p>
+    <p>Bridges semiconductor device physics, physics-based compact modeling, and radio-frequency circuit design through integrated simulation projects.</p>
+    <p>Students investigate high-electron-mobility transistors (HEMTs) using device-level TCAD, Verilog-A compact modeling, DC and RF characterization, electrothermal analysis, and circuit-level simulations.</p>
+    <p>The course introduces industry-standard tools including Synopsys Sentaurus TCAD and Keysight ADS, while emphasizing model calibration, technical communication, and independent troubleshooting.</p>
+    <p><a href="https://courses.illinois.edu/schedule/2026/spring/ECE/498">Course information — Spring 2026</a></p>
+  </div>
+  <figure class="lab-course-figure">
+    <a href="{{ '/assets/teaching-figures/ece498.webp' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/assets/teaching-figures/ece498.webp' | relative_url }}" alt="ECE 498: AlGaN/GaN HEMT, a compact-model code excerpt, transistor symbol, and illustrative RF Smith chart." width="300" height="300" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Device-to-circuit modeling workflow. The code excerpt and RF response are illustrative.</figcaption>
+  </figure>
+</div>
 
 ### Other Courses
 
