@@ -4,6 +4,12 @@ title: Teaching
 permalink: /teaching/
 ---
 
+<style>
+.post-content h3 {
+  color: #E84A27;
+}
+</style>
+
 ## Teaching Philosophy
 
 I believe that engineering education should cultivate
