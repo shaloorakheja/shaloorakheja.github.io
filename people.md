@@ -6,13 +6,13 @@ permalink: /people/
 
 ## Principal Investigator
 
-<div class="lab-pi-profile">
+<div class="lab-pi-profile" style="display:flex; flex-wrap:wrap; align-items:flex-start; gap:24px; margin:24px 0 36px;">
   <img class="lab-pi-photo"
        src="{{ '/assets/people/shaloo-rakheja.jpg' | relative_url }}"
        alt="Shaloo Rakheja"
-       width="640" height="800" decoding="async">
+       width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" decoding="async">
 
-  <div class="lab-pi-bio">
+  <div class="lab-pi-bio" style="flex:1 1 380px; min-width:0;">
     <h3>Shaloo Rakheja</h3>
     <p>
       <strong>Associate Professor and Intel Alumni Endowed Faculty Fellow</strong><br>
@@ -42,65 +42,65 @@ permalink: /people/
 ## Ph.D. Students
 
 <!-- To add a student, copy one lab-student article and change the photo, name, and description. -->
-<div class="lab-student-grid">
+<div class="lab-student-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap:32px 28px; align-items:start; margin:24px 0 36px;">
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/kevin-daniel.jpg' | relative_url }}"
-         alt="Kevin Daniel" width="320" height="400" loading="lazy" decoding="async">
+         alt="Kevin Daniel" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Kevin Daniel</h3>
       <p>Electronic transport in two-dimensional materials subjected to strain and strain gradients.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/shomik-chatterjee.jpg' | relative_url }}"
-         alt="Shomik Chatterjee" width="136" height="170" loading="lazy" decoding="async">
+         alt="Shomik Chatterjee" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Shomik Chatterjee</h3>
       <p>Modeling and simulation of electrochemical random-access memory devices for continual learning and edge computing.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/ankan-ghosh-dastider.jpg' | relative_url }}"
-         alt="Ankan Ghosh Dastider" width="184" height="230" loading="lazy" decoding="async">
+         alt="Ankan Ghosh Dastider" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Ankan Ghosh Dastider</h3>
       <p>Physics-based modeling and simulation of ultrascaled high-speed semiconductor transistors.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/golam-mahmud-samdani.jpg' | relative_url }}"
-         alt="Golam Mahmud Samdani" width="136" height="170" loading="lazy" decoding="async">
+         alt="Golam Mahmud Samdani" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Golam Mahmud Samdani</h3>
       <p>Modeling and simulation of ferroelectric devices and circuits.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/sheikh-mohd-ta-seen-afrid.jpg' | relative_url }}"
-         alt="Sheikh Mohd. Ta-Seen Afrid" width="140" height="175" loading="lazy" decoding="async">
+         alt="Sheikh Mohd. Ta-Seen Afrid" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Sheikh Mohd. Ta-Seen Afrid</h3>
       <p>Electronic transport modeling in strained two-dimensional materials.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/soumak-nandi.jpg' | relative_url }}"
-         alt="Soumak Nandi" width="480" height="600" loading="lazy" decoding="async">
+         alt="Soumak Nandi" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Soumak Nandi</h3>
       <p>Transport physics and modeling of optically gated ultrawide-bandgap semiconductor devices.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/deokhwa-seo.jpg' | relative_url }}"
-         alt="Deokhwa Seo" width="156" height="195" loading="lazy" decoding="async">
+         alt="Deokhwa Seo" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Deokhwa Seo</h3>
       <p>Straintronics in two-dimensional materials.</p>
@@ -113,20 +113,20 @@ permalink: /people/
 
 ## Undergraduate Researchers
 
-<div class="lab-student-grid">
+<div class="lab-student-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap:32px 28px; align-items:start; margin:24px 0 36px;">
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/surya-bhamidi.jpg' | relative_url }}"
-         alt="Surya Bhamidi" width="320" height="400" loading="lazy" decoding="async">
+         alt="Surya Bhamidi" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Surya Bhamidi</h3>
       <p>Nanoscale interconnect modeling.</p>
     </div>
   </article>
 
-  <article class="lab-student">
+  <article class="lab-student" style="display:block; min-width:0; padding:0; break-inside:avoid;">
     <img class="lab-student-photo" src="{{ '/assets/people/jaden-yang.jpg' | relative_url }}"
-         alt="Jaden Yang" width="160" height="200" loading="lazy" decoding="async">
+         alt="Jaden Yang" width="156" height="195" style="display:block; width:156px; height:195px; max-width:100%; object-fit:cover; flex:none; margin:0 0 10px;" loading="lazy" decoding="async">
     <div>
       <h3>Jaden Yang</h3>
       <p>Straintronics with two-dimensional materials.</p>
