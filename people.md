@@ -139,29 +139,29 @@ permalink: /people/
 
 ## Doctoral Alumni and Former Doctoral Researchers
 
-| Name | Year | Reported Placement |
-| --- | --- | --- |
-| Yicong Dong | 2026 | Intel |
-| Siyuan Qian | 2026 | Startup, Hong Kong |
-| Ashwin Tunga | 2026 | SanDisk |
-| Ankit Shukla | 2023 | Analog Devices |
-| Kexin Li | 2022 | Assistant Professor, Arizona State University |
-| Arun Parthasarathy | 2021 | Cirrus Logic |
-| Elahe Yarmoghaddam* | 2020 | GlobalFoundries |
-| Seyed M. Farzaneh | 2020 | Postdoctoral Associate, New York University |
-| Nikhil Rangarajan | 2019 | Research Scientist, Micron |
+| Name | Year | Reported Placement | Thesis |
+| --- | --- | --- | --- |
+| Yicong Dong | 2026 | Intel | [Modeling of III-V Semiconductor Microelectronics and Photonics for Radio-Frequency Applications](https://www.ideals.illinois.edu/items/141944) |
+| Siyuan Qian | 2026 | Startup, Hong Kong | [Novel Materials and Devices for Next-Generation Computation](https://www.ideals.illinois.edu/items/141570) |
+| Ashwin Tunga | 2026 | SanDisk | Modeling and Simulation of Emerging Material Devices and Circuits for Next-Generation Electronics |
+| Ankit Shukla | 2023 | Analog Devices | [Understanding Order Dynamics in Magnetic and Ferroelectric Materials and Devices for Next Generation Computing](https://www.ideals.illinois.edu/items/131572) |
+| Kexin Li | 2022 | Assistant Professor, Arizona State University | [Modeling and Simulation of III-Nitride Devices and Circuits for Next Generation Communications and Quantum Computing](https://www.ideals.illinois.edu/items/125321) |
+| Arun Parthasarathy | 2021 | Cirrus Logic | [Electrical Control of Spin Dynamics in Magnetic Materials](https://www.proquest.com/docview/2554327968?pq-origsite=gscholar&fromopenview=true) |
+| Elahe Yarmoghaddam* | 2020 | GlobalFoundries | Compact Modeling of Layered Materials Transistors for More-Than-Moore Applications |
+| Seyed M. Farzaneh | 2020 | Postdoctoral Associate, New York University | [Two-Dimensional Materials and Topological Insulators for Spintronics: A Theoretical Study of Spin-Charge Effects](https://www.proquest.com/docview/2510292848?pq-origsite=gscholar&fromopenview=true) |
+| Nikhil Rangarajan | 2019 | Research Scientist, Micron | [Spintronics Logic and Memory Applications](https://www.proquest.com/docview/2386208514?pq-origsite=gscholar&fromopenview=true) |
 
 *Elahe Yarmoghaddam conducted doctoral research under
 Prof. Rakheja's supervision from 2016 to 2020 at NYU.
 
 ## M.S. Alumni
 
-| Name | Year | Reported Placement |
-| --- | --- | --- |
-| Ethan White | 2025 | Texas Instruments |
-| Lingyi Huang | 2020 | Doctoral studies, Rutgers University |
-| Suhaila M. Shakiah | 2018 | Applied Scientist, Amazon |
-| Ruturaj Pujari | 2017 | Advisory Engineer, IBM |
+| Name | Year | Reported Placement | Thesis |
+| --- | --- | --- | --- |
+| Ethan White | 2025 | Texas Instruments | [A Physics Based Compact Model for a Diamond Optically Gated Field Effect Transistor](https://www.ideals.illinois.edu/items/136266) |
+| Lingyi Huang | 2020 | Doctoral studies, Rutgers University | — |
+| Suhaila M. Shakiah | 2018 | Applied Scientist, Amazon | — |
+| Ruturaj Pujari | 2017 | Advisory Engineer, IBM | — |
 
 ## Postdoctoral Researchers and Collaborators
 
