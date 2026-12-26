@@ -202,13 +202,6 @@ Prof. Rakheja's supervision from 2016 to 2020 at NYU.
 
 ## Joining Our Group
 
-We welcome inquiries from motivated graduate and
-undergraduate students interested in computational
-electronics, semiconductor device physics, and
-physics-based modeling of emerging technologies.
-
-## Joining Our Group
-
 The Rakheja Lab welcomes intellectually curious and motivated students
 interested in understanding the physics of electronic materials and
 devices and translating fundamental scientific insights into new
