@@ -717,3 +717,39 @@ a:focus-visible,
     flex-basis: 28px;
   }
 }
+
+/* Mobile portrait and student profile refinement */
+
+@media screen and (max-width: 560px) {
+
+  .lab-student-grid {
+    grid-template-columns: 1fr !important;
+    row-gap: 28px;
+  }
+
+  .lab-student {
+    display: grid !important;
+    grid-template-columns: minmax(88px, 110px) minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+
+  .post-content .lab-student-photo {
+    width: 100% !important;
+    max-width: 110px;
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    margin: 0 !important;
+  }
+
+  .post-content .lab-student h3 {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .post-content .lab-student p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
