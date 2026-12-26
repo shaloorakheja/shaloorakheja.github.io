@@ -575,3 +575,120 @@ a:focus-visible,
     margin: 1.25rem 0 1.5rem;
   }
 }
+
+
+/* People page: Principal Investigator and student profiles. */
+
+.lab-pi-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+  margin: 24px 0 36px;
+}
+
+.post-content .lab-pi-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+}
+
+.post-content .lab-pi-bio h3 {
+  color: var(--lab-orange, #e84a27);
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.post-content .lab-pi-bio p {
+  margin-bottom: 14px;
+}
+
+.lab-student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 32px;
+  align-items: start;
+  margin: 24px 0 36px;
+}
+
+.lab-student {
+  min-width: 0;
+  padding: 0;
+}
+
+.post-content .lab-student-photo {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 0 12px;
+}
+
+.post-content .lab-student h3 {
+  color: var(--lab-orange-text, #b43d20);
+  font-size: 19px;
+  line-height: 1.35;
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+
+.post-content .lab-student p {
+  color: var(--lab-ink, #233249);
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 32ch;
+  margin: 0;
+}
+
+@media screen and (max-width: 880px) {
+  .lab-student-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .lab-pi-profile {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .post-content .lab-pi-photo {
+    max-width: 300px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .lab-student-grid {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .lab-student {
+    display: grid;
+    grid-template-columns: minmax(88px, 110px) minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+
+  .post-content .lab-student-photo {
+    margin: 0;
+    max-width: 110px;
+  }
+
+  .post-content .lab-student h3 {
+    font-size: 17px;
+  }
+
+  .post-content .lab-student p {
+    font-size: 14px;
+    max-width: none;
+  }
+}
+
