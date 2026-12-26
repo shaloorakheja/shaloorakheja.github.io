@@ -211,8 +211,31 @@ Prospective graduate students are encouraged to send
 a CV, a brief statement of research interests, and a
 description of their previous research experience.
 
-Undergraduate students interested in semiconductor
-physics, scientific computing, and device modeling
-are also encouraged to contact Prof. Rakheja.
+### Undergraduate Research Opportunities
 
-[Contact Prof. Rakheja](mailto:rakheja@illinois.edu)
+We welcome inquiries from motivated undergraduate students interested
+in semiconductor physics, electronic materials, scientific computing,
+and computational modeling.
+
+Students from Electrical and Computer Engineering should have
+completed both **ECE 340 (Semiconductor Devices)** and
+**ECE 329 (Fields and Waves I)** before joining the group.
+
+Students from Physics, Materials Science, and other related disciplines
+are also encouraged to apply and should describe their relevant
+preparation in mathematics, physics, and scientific computing.
+
+Undergraduate researchers have opportunities to develop analytical
+and computational skills, work alongside graduate researchers,
+participate in research discussions, and progressively take ownership
+of independent research problems.
+
+Interested students should contact Prof. Rakheja with:
+
+- A current CV or résumé.
+- Relevant coursework and computational experience.
+- A brief description of their research interests.
+- Their anticipated availability and research time commitment.
+
+[Illinois ECE Undergraduate Research](https://ece.illinois.edu/academics/student-research)
+| [Contact Prof. Rakheja](mailto:rakheja@illinois.edu)
