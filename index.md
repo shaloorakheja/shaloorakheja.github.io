@@ -10,6 +10,14 @@ permalink: /
     <p class="lab-lead">Predictive modeling to understand, engineer, and advance electronic technologies.</p>
     <p>Our research connects fundamental materials physics, carrier transport, and device operation to the design of high-performance and energy-efficient electronics.</p>
     <p>We develop physics-based computational frameworks that reveal new operating principles, guide experiments, and bridge materials discovery, device innovation, and circuit and system design.</p>
+    <p>
+  <strong style="color: var(--lab-orange-text);">
+    Ph.D. Opportunities — Fall 2027
+  </strong><br>
+  The Rakheja Lab anticipates recruiting 1–2 Ph.D. students
+  interested in computational electronics, semiconductor device
+  physics, and emerging electronic technologies.
+</p>
     <div class="lab-actions">
       <a href="/research/">Explore our research</a>
       <a href="/people/#joining-our-group">Join our group</a>
