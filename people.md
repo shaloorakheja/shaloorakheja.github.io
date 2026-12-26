@@ -30,10 +30,12 @@ permalink: /people/
   <li>B.Tech., Electrical Engineering, IIT Kanpur, 2005</li>
 </ul>
 
-   <p>
+<p>
   <a href="https://ece.illinois.edu/about/directory/faculty/rakheja">Faculty Profile</a>
   ·
   <a href="https://scholar.google.com/citations?user=CEBLO1gAAAAJ&amp;hl=en">Google Scholar</a>
+  ·
+  <a href="https://orcid.org/0000-0001-7501-275X">ORCID</a>
   ·
   <a href="https://www.linkedin.com/in/shaloo-rakheja-4172558">LinkedIn</a>
   ·
