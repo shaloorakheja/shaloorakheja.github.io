@@ -6,81 +6,134 @@ permalink: /people/
 
 ## Principal Investigator
 
-### Shaloo Rakheja
+<div class="lab-pi-profile">
+  <img class="lab-pi-photo"
+       src="{{ '/assets/people/shaloo-rakheja.jpg' | relative_url }}"
+       alt="Shaloo Rakheja"
+       width="640" height="800" decoding="async">
 
-Associate Professor and Intel Alumni Endowed Faculty Fellow  
-Department of Electrical and Computer Engineering  
-University of Illinois Urbana-Champaign
+  <div class="lab-pi-bio">
+    <h3>Shaloo Rakheja</h3>
+    <p>
+      <strong>Associate Professor and Intel Alumni Endowed Faculty Fellow</strong><br>
+      Department of Electrical and Computer Engineering<br>
+      University of Illinois Urbana-Champaign
+    </p>
+    <p>Director, Center for Advanced Semiconductor Chips with Accelerated Performance (ASAP)</p>
+    <p>Director, Illinois Semiconductor Workforce Network (ISWN)</p>
 
-Director, Center for Advanced Semiconductor Chips with
-Accelerated Performance (ASAP)
+    <p><strong>Education</strong></p>
+    <ul>
+      <li>Ph.D., Electrical and Computer Engineering, Georgia Institute of Technology, 2012</li>
+      <li>M.S., Electrical and Computer Engineering, Georgia Institute of Technology, 2009</li>
+      <li>B.Tech., Electrical Engineering, IIT Kanpur, 2005</li>
+    </ul>
 
-Director, Illinois Semiconductor Workforce Network (ISWN)
-
-**Education**
-
-- Ph.D., Electrical and Computer Engineering,
-  Georgia Institute of Technology, 2012
-- M.S., Electrical and Computer Engineering,
-  Georgia Institute of Technology, 2009
-- B.Tech., Electrical Engineering, IIT Kanpur, 2005
-
-[Faculty Profile](https://ece.illinois.edu/about/directory/faculty/rakheja) |
-[Email](mailto:rakheja@illinois.edu)
+    <p>
+      <a href="https://ece.illinois.edu/about/directory/faculty/rakheja">Faculty Profile</a>
+      ·
+      <a href="mailto:rakheja@illinois.edu">Email</a>
+    </p>
+  </div>
+</div>
 
 ---
 
 ## Ph.D. Students
 
-### Kevin Daniel
+<!-- To add a student, copy one lab-student article and change the photo, name, and description. -->
+<div class="lab-student-grid">
 
-Electronic transport in two-dimensional materials
-subjected to strain and strain gradients.
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/kevin-daniel.jpg' | relative_url }}"
+         alt="Kevin Daniel" width="320" height="400" loading="lazy" decoding="async">
+    <div>
+      <h3>Kevin Daniel</h3>
+      <p>Electronic transport in two-dimensional materials subjected to strain and strain gradients.</p>
+    </div>
+  </article>
 
-### Shomik Chatterjee
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/shomik-chatterjee.jpg' | relative_url }}"
+         alt="Shomik Chatterjee" width="136" height="170" loading="lazy" decoding="async">
+    <div>
+      <h3>Shomik Chatterjee</h3>
+      <p>Modeling and simulation of electrochemical random-access memory devices for continual learning and edge computing.</p>
+    </div>
+  </article>
 
-Modeling and simulation of electrochemical random-access
-memory devices for continual learning and edge computing.
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/ankan-ghosh-dastider.jpg' | relative_url }}"
+         alt="Ankan Ghosh Dastider" width="184" height="230" loading="lazy" decoding="async">
+    <div>
+      <h3>Ankan Ghosh Dastider</h3>
+      <p>Physics-based modeling and simulation of ultrascaled high-speed semiconductor transistors.</p>
+    </div>
+  </article>
 
-### Ankan Ghosh Dastider
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/golam-mahmud-samdani.jpg' | relative_url }}"
+         alt="Golam Mahmud Samdani" width="136" height="170" loading="lazy" decoding="async">
+    <div>
+      <h3>Golam Mahmud Samdani</h3>
+      <p>Modeling and simulation of ferroelectric devices and circuits.</p>
+    </div>
+  </article>
 
-Physics-based modeling and simulation of ultrascaled
-high-speed semiconductor transistors.
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/sheikh-mohd-ta-seen-afrid.jpg' | relative_url }}"
+         alt="Sheikh Mohd. Ta-Seen Afrid" width="140" height="175" loading="lazy" decoding="async">
+    <div>
+      <h3>Sheikh Mohd. Ta-Seen Afrid</h3>
+      <p>Electronic transport modeling in strained two-dimensional materials.</p>
+    </div>
+  </article>
 
-### Golam Mahmud Samdani
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/soumak-nandi.jpg' | relative_url }}"
+         alt="Soumak Nandi" width="480" height="600" loading="lazy" decoding="async">
+    <div>
+      <h3>Soumak Nandi</h3>
+      <p>Transport physics and modeling of optically gated ultrawide-bandgap semiconductor devices.</p>
+    </div>
+  </article>
 
-Modeling and simulation of ferroelectric devices
-and circuits.
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/deokhwa-seo.jpg' | relative_url }}"
+         alt="Deokhwa Seo" width="156" height="195" loading="lazy" decoding="async">
+    <div>
+      <h3>Deokhwa Seo</h3>
+      <p>Straintronics in two-dimensional materials.</p>
+    </div>
+  </article>
 
-### Sheikh Mohd. Ta-Seen Afrid
-
-Electronic transport modeling in strained
-two-dimensional materials.
-
-### Soumak Nandi
-
-Transport physics and modeling of optically gated
-ultrawide-bandgap semiconductor devices.
-
-### Deokhwa Seo
-
-Straintronics in two-dimensional materials.
+</div>
 
 ---
 
 ## Undergraduate Researchers
 
-### Surya Bhamidi
+<div class="lab-student-grid">
 
-Nanoscale interconnect modeling.
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/surya-bhamidi.jpg' | relative_url }}"
+         alt="Surya Bhamidi" width="320" height="400" loading="lazy" decoding="async">
+    <div>
+      <h3>Surya Bhamidi</h3>
+      <p>Nanoscale interconnect modeling.</p>
+    </div>
+  </article>
 
-### Neil Deo
+  <article class="lab-student">
+    <img class="lab-student-photo" src="{{ '/assets/people/jaden-yang.jpg' | relative_url }}"
+         alt="Jaden Yang" width="160" height="200" loading="lazy" decoding="async">
+    <div>
+      <h3>Jaden Yang</h3>
+      <p>Straintronics with two-dimensional materials.</p>
+    </div>
+  </article>
 
-Electrochemical random-access memory devices.
-
-### Jaden Yang
-
-Straintronics with two-dimensional materials.
+</div>
 
 ---
 
@@ -119,6 +172,7 @@ Prof. Rakheja's supervision from 2016 to 2020 at NYU.
 
 ## Former Undergraduate Researchers
 
+- Neil Deo (2025)
 - Johan Martinez (2024–2025)
 - Jaelyn Abdullah (2024–2025)
 - Sridevi Pulugurtha (2023–2024)
