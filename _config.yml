@@ -50,3 +50,12 @@ defaults:
       path: "leadership.md"
     values:
       description: "Shaloo Rakheja's leadership of the ASAP Center and Illinois Semiconductor Workforce Network, along with STEM outreach, research mentorship, and service."
+
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/link-preview.png
+        width: 1200
+        height: 630
+        alt: "Rakheja Lab — Computational Electronics and Device Physics, from materials to circuits"
