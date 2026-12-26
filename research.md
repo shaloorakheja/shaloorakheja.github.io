@@ -36,12 +36,9 @@ device functionalities.
 
 **Research topics:**
 
-- Quantum and semiclassical carrier transport
-- Strain-induced electronic phenomena and valley transport
 - Two-dimensional materials and heterostructures
-- Electronic transport across metal-semiconductor interfaces
-- Nanoscale contact resistance and carrier injection
-- Quantum confinement and size-dependent device physics
+- Strain-induced electronic phenomena and valley transport
+- Carrier transport and injection across pristine and defective interfaces
 
 <h2 id="2-high-performance-semiconductor-devices" class="lab-research-heading">2. High-Performance Semiconductor Devices</h2>
 
@@ -65,12 +62,9 @@ interactions, thermal effects, and device performance.
 
 **Research topics:**
 
-- GaN high-electron-mobility transistors
-- Carrier and phonon transport far from equilibrium
-- Hot-phonon effects and electrothermal coupling
-- Radio-frequency performance and nonlinearities
-- Semiconductor device reliability
-- Advanced transistor architectures and scaling
+- GaN high-electron-mobility and nanosheet transistors
+- Optically gated diamond transistors
+- Nonequilibrium carrier and phonon transport
 
 <h2 id="3-ferroic-materials-and-emerging-memory-devices" class="lab-research-heading">3. Ferroic Materials and Emerging Memory Devices</h2>
 
@@ -93,12 +87,9 @@ energy consumption, and functional performance.
 
 **Research topics:**
 
-- Ferroelectric polarization dynamics
-- Ferroelectric field-effect transistors
-- Magnetization dynamics and spintronic devices
-- Stochastic switching and device variability
-- Emerging nonvolatile memory technologies
-- Devices for neuromorphic computing
+- Ferroelectric and spintronic devices
+- Stochastic order-parameter dynamics
+- Nonvolatile memory, neuromorphic and probabilistic computing
 
 <h2 id="4-multiscale-modeling-and-technology-co-design" class="lab-research-heading">4. Multiscale Modeling and Technology Co-Design</h2>
 
@@ -122,24 +113,20 @@ circuits, and computing architectures.
 
 **Research topics:**
 
-- Physics-based compact device modeling
-- Multiscale and multiphysics simulation
-- Data-driven parameter extraction and model calibration
-- Surrogate modeling and uncertainty quantification
-- Design-technology co-optimization
-- Emerging technologies for energy-efficient computing
+- Physics-based compact and surrogate modeling
+- Model calibration, parameter extraction, and uncertainty quantification
+- Design–technology co-optimization
 
 ## Computational Methodologies
 
 Our research integrates a range of computational approaches,
 including:
 
-- Electronic structure and materials modeling
-- Quantum and semiclassical transport theory
-- Deterministic kinetic transport solvers
-- Coupled electrostatic and electrothermal modeling
-- Stochastic differential equations
-- Physics-based compact models and circuit simulation
+- Density functional theory and electronic structure calculations
+- Boltzmann transport and Fermi kinetics solvers
+- Coupled quantum, electrostatic, and electrothermal device simulation
+- Stochastic differential equations and Fokker–Planck methods
+- Verilog-A compact modeling and circuit simulation
 - Machine learning and scientific computing
 
 [Explore our publications]({{ '/publications/' | relative_url }}).
