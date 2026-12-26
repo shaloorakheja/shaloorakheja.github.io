@@ -207,9 +207,50 @@ undergraduate students interested in computational
 electronics, semiconductor device physics, and
 physics-based modeling of emerging technologies.
 
-Prospective graduate students are encouraged to send
-a CV, a brief statement of research interests, and a
-description of their previous research experience.
+## Joining Our Group
+
+The Rakheja Lab welcomes intellectually curious and motivated students
+interested in understanding the physics of electronic materials and
+devices and translating fundamental scientific insights into new
+electronic technologies.
+
+Our research combines theoretical physics, mathematical modeling,
+scientific computing, and semiconductor device engineering. Students
+have opportunities to develop computational frameworks, collaborate
+with experimental researchers, and connect materials-level discoveries
+with device and circuit applications.
+
+### Prospective Graduate Students
+
+We welcome inquiries from students with backgrounds in electrical
+engineering, physics, materials science, applied mathematics, and
+related disciplines.
+
+A strong foundation in mathematics and physics, intellectual
+curiosity, and an enthusiasm for computational research are particularly
+valuable. Prior experience with every simulation tool or modeling
+technique is not expected.
+
+Prospective graduate students are encouraged to contact Prof. Rakheja
+with:
+
+- A current CV or résumé.
+- A brief description of their research interests.
+- A summary of relevant coursework, research, or computational experience.
+- An explanation of how their interests align with our group's research.
+
+**Fall 2027 Recruitment:** We anticipate recruiting 1–2 Ph.D.
+students for Fall 2027. We encourage motivated candidates with
+strong foundations in mathematics, physics, and engineering
+and an interest in computational research to apply.
+
+Formal applications must be submitted through the University of
+Illinois graduate admissions process.
+
+[Illinois ECE Ph.D. Admissions](https://ece.illinois.edu/admissions/graduate/phd)
+| [Contact Prof. Rakheja](mailto:rakheja@illinois.edu)
+
+
 
 ### Undergraduate Research Opportunities
 
