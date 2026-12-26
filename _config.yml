@@ -3,7 +3,15 @@ description: Computational Electronics and Device Physics
 author: Shaloo Rakheja
 email: rakheja@illinois.edu
 
+url: "https://shaloorakheja.github.io"
+baseurl: ""
+lang: en-US
+
 theme: minima
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 header_pages:
   - research.md
@@ -11,3 +19,34 @@ header_pages:
   - publications.md
   - teaching.md
   - leadership.md
+
+defaults:
+  - scope:
+      path: "index.md"
+    values:
+      description: "Shaloo Rakheja's lab at the University of Illinois Urbana-Champaign advances computational electronics, semiconductor device physics, and multiscale modeling."
+
+  - scope:
+      path: "research.md"
+    values:
+      description: "Explore quantum and nanoscale transport, GaN and diamond devices, ferroic materials, emerging memory, and multiscale device and circuit modeling."
+
+  - scope:
+      path: "people.md"
+    values:
+      description: "Meet Professor Shaloo Rakheja, graduate and undergraduate researchers, and alumni of the Rakheja Lab at the University of Illinois Urbana-Champaign."
+
+  - scope:
+      path: "publications.md"
+    values:
+      description: "Research publications by Shaloo Rakheja and collaborators, including journal articles, conference papers, books, and preprints with DOI links."
+
+  - scope:
+      path: "teaching.md"
+    values:
+      description: "Semiconductor device physics, electronic transport, RF device modeling, and computational education courses taught by Shaloo Rakheja at Illinois."
+
+  - scope:
+      path: "leadership.md"
+    values:
+      description: "Shaloo Rakheja's leadership of the ASAP Center and Illinois Semiconductor Workforce Network, along with STEM outreach, research mentorship, and service."
