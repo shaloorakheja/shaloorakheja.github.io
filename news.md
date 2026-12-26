@@ -22,6 +22,8 @@ of the Rakheja Lab and its members.
   - **Shomik Chatterjee** — Sandia National Laboratories.
   - **Golam Mahmud Samdani** — Seagate Technology.
     
+- **Ph.D. graduations:** Congratulations to Ashwin Tunga, Siyuan Qian, and Yicong Dong on successfully defending their doctoral dissertations and earning their Ph.D. degrees!
+
 - **Ph.D. preliminary examinations:** Congratulations to Ankan Ghosh Dastider and Kevin Daniel on successfully passing their doctoral preliminary examinations.
 
 - **Sundaram Seshu International Student Fellowship:** Ankan Ghosh
