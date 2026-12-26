@@ -3,7 +3,11 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
-
+<style>
+.post-content h3 {
+  color: #E84A27;
+}
+</style>
 For citation records and related research outputs, see [Google Scholar](https://scholar.google.com/citations?user=CEBLO1gAAAAJ&hl=en).
 
 [Journal articles](#journal-articles-and-magazine-articles) · [Books and chapters](#books-and-chapters) · [Preprints and monographs](#preprints-and-monographs) · [Conference publications and abstracts](#conference-publications-and-abstracts)
