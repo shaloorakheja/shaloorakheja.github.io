@@ -691,4 +691,29 @@ a:focus-visible,
     max-width: none;
   }
 }
+/* Rakheja Lab logo in navigation header */
 
+.site-header .site-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-header .site-title::before {
+  content: "";
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  background: url("favicon.svg") center / contain no-repeat;
+}
+
+/* Smaller logo for mobile screens */
+
+@media screen and (max-width: 600px) {
+  .site-header .site-title::before {
+    width: 28px;
+    height: 28px;
+    flex-basis: 28px;
+  }
+}
