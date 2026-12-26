@@ -17,7 +17,7 @@ of the Rakheja Lab and its members.
 ## 2026
 
 - **Open-source simulation tool:** The Rakheja Lab releases [xCAMSim](https://nanohub.org/resources/xcamsim), a TCAM array simulator for emerging memory technologies, publicly available through nanoHUB.
-- 
+
 - **Sundaram Seshu International Student Fellowship:** Ankan Ghosh
   Dastider receives the graduate fellowship from Illinois ECE.
 
