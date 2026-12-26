@@ -22,12 +22,13 @@ permalink: /people/
     <p>Director, Center for Advanced Semiconductor Chips with Accelerated Performance (ASAP)</p>
     <p>Director, Illinois Semiconductor Workforce Network (ISWN)</p>
 
-    <p><strong>Education</strong></p>
-    <ul>
-      <li>Ph.D., Electrical and Computer Engineering, Georgia Institute of Technology, 2012</li>
-      <li>M.S., Electrical and Computer Engineering, Georgia Institute of Technology, 2009</li>
-      <li>B.Tech., Electrical Engineering, IIT Kanpur, 2005</li>
-    </ul>
+   <p><strong>Education and Postdoctoral Training</strong></p>
+<ul>
+  <li>Postdoctoral Research, Massachusetts Institute of Technology (MIT), January 2013 – December 2014</li>
+  <li>Ph.D., Electrical and Computer Engineering, Georgia Institute of Technology, 2012</li>
+  <li>M.S., Electrical and Computer Engineering, Georgia Institute of Technology, 2009</li>
+  <li>B.Tech., Electrical Engineering, IIT Kanpur, 2005</li>
+</ul>
 
     <p>
       <a href="https://ece.illinois.edu/about/directory/faculty/rakheja">Faculty Profile</a>
