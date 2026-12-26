@@ -18,6 +18,12 @@ of the Rakheja Lab and its members.
 
 - **Open-source simulation tool:** The Rakheja Lab releases [xCAMSim](https://nanohub.org/resources/xcamsim), a TCAM array simulator for emerging memory technologies, publicly available through nanoHUB.
 
+- **NSF INTERN awards:** The Rakheja Lab receives two NSF INTERN supplemental awards supporting graduate student research internships in Spring 2027:
+  - **Shomik Chatterjee** — Sandia National Laboratories.
+  - **Golam Mahmud Samdani** — Seagate Technology.
+    
+- **Ph.D. preliminary examinations:** Congratulations to Ankan Ghosh Dastider and Kevin Daniel on successfully passing their doctoral preliminary examinations.
+
 - **Sundaram Seshu International Student Fellowship:** Ankan Ghosh
   Dastider receives the graduate fellowship from Illinois ECE.
 
