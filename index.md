@@ -84,9 +84,9 @@ permalink: /
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://shaloorakheja.github.io/#rakheja-lab",
+  "@id": "https://shaloorakheja.com/#rakheja-lab",
   "name": "Rakheja Lab",
-  "url": "https://shaloorakheja.github.io/",
+  "url": "https://shaloorakheja.com/",
   "description": "Academic research group specializing in computational electronics, semiconductor device physics, and multiscale modeling at the University of Illinois Urbana-Champaign.",
   "parentOrganization": {
     "@type": "CollegeOrUniversity",
@@ -95,7 +95,7 @@ permalink: /
   },
   "member": {
     "@type": "Person",
-    "@id": "https://shaloorakheja.github.io/people/#principal-investigator",
+    "@id": "https://shaloorakheja.com/people/#principal-investigator",
     "name": "Shaloo Rakheja"
   },
   "knowsAbout": [
