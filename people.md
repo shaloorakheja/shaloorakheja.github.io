@@ -273,3 +273,70 @@ Interested students should contact Prof. Rakheja with:
 
 [Illinois ECE Undergraduate Research](https://ece.illinois.edu/academics/student-research)
 | [Contact Prof. Rakheja](mailto:rakheja@illinois.edu)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://shaloorakheja.github.io/people/#principal-investigator",
+  "name": "Shaloo Rakheja",
+  "honorificPrefix": "Prof.",
+  "honorificSuffix": "Ph.D.",
+  "givenName": "Shaloo",
+  "familyName": "Rakheja",
+  "jobTitle": "Associate Professor of Electrical and Computer Engineering",
+  "description": "Associate Professor and Intel Alumni Endowed Faculty Fellow at the University of Illinois Urbana-Champaign and Principal Investigator of the Rakheja Lab.",
+  "url": "https://shaloorakheja.github.io/people/#principal-investigator",
+  "image": "https://shaloorakheja.github.io/assets/people/shaloo-rakheja.jpg",
+  "email": "mailto:rakheja@illinois.edu",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Illinois Urbana-Champaign",
+    "url": "https://illinois.edu/"
+  },
+  "affiliation": [
+    {
+      "@type": "Organization",
+      "name": "Department of Electrical and Computer Engineering",
+      "url": "https://ece.illinois.edu/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shaloorakheja.github.io/#rakheja-lab",
+      "name": "Rakheja Lab",
+      "url": "https://shaloorakheja.github.io/"
+    }
+  ],
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Georgia Institute of Technology",
+      "url": "https://www.gatech.edu/"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Technology Kanpur",
+      "url": "https://www.iitk.ac.in/"
+    }
+  ],
+  "knowsAbout": [
+    "Computational Electronics",
+    "Semiconductor Device Physics",
+    "Quantum Transport",
+    "Nanoscale Electronic Transport",
+    "Two-Dimensional Materials",
+    "Wide-Bandgap Semiconductor Devices",
+    "Ferroelectric Materials and Devices",
+    "Spintronics",
+    "Compact Device Modeling",
+    "Multiscale Modeling",
+    "Technology-Device-Circuit Co-Design"
+  ],
+  "sameAs": [
+    "https://ece.illinois.edu/about/directory/faculty/rakheja",
+    "https://scholar.google.com/citations?user=CEBLO1gAAAAJ&hl=en",
+    "https://orcid.org/0000-0001-7501-275X",
+    "https://www.linkedin.com/in/shaloo-rakheja-4172558"
+  ]
+}
+</script>
