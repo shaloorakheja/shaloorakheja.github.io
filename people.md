@@ -22,7 +22,7 @@ permalink: /people/
     <p>Director, Center for Advanced Semiconductor Chips with Accelerated Performance (ASAP)</p>
     <p>Director, Illinois Semiconductor Workforce Network (ISWN)</p>
 
-   <p><strong>Education and Postdoctoral Training</strong></p>
+   <p><strong>Professional Preparation</strong></p>
 <ul>
   <li>Postdoctoral Research, Massachusetts Institute of Technology (MIT), January 2013 – December 2014</li>
   <li>Ph.D., Electrical and Computer Engineering, Georgia Institute of Technology, 2012</li>
