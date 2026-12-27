@@ -278,7 +278,7 @@ Interested students should contact Prof. Rakheja with:
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://shaloorakheja.github.io/people/#principal-investigator",
+  "@id": "https://shaloorakheja.com/people/#principal-investigator",
   "name": "Shaloo Rakheja",
   "honorificPrefix": "Prof.",
   "honorificSuffix": "Ph.D.",
@@ -286,8 +286,8 @@ Interested students should contact Prof. Rakheja with:
   "familyName": "Rakheja",
   "jobTitle": "Associate Professor of Electrical and Computer Engineering",
   "description": "Associate Professor and Intel Alumni Endowed Faculty Fellow at the University of Illinois Urbana-Champaign and Principal Investigator of the Rakheja Lab.",
-  "url": "https://shaloorakheja.github.io/people/#principal-investigator",
-  "image": "https://shaloorakheja.github.io/assets/people/shaloo-rakheja.jpg",
+  "url": "https://shaloorakheja.com/people/#principal-investigator",
+  "image": "https://shaloorakheja.com/assets/people/shaloo-rakheja.jpg",
   "email": "mailto:rakheja@illinois.edu",
   "worksFor": {
     "@type": "CollegeOrUniversity",
@@ -302,9 +302,9 @@ Interested students should contact Prof. Rakheja with:
     },
     {
       "@type": "Organization",
-      "@id": "https://shaloorakheja.github.io/#rakheja-lab",
+      "@id": "https://shaloorakheja.com/#rakheja-lab",
       "name": "Rakheja Lab",
-      "url": "https://shaloorakheja.github.io/"
+      "url": "https://shaloorakheja.com/"
     }
   ],
   "alumniOf": [
