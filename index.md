@@ -53,22 +53,22 @@ permalink: /
   <div class="lab-research-card">
     <h3>Quantum &amp; Nanoscale Electronic Transport</h3>
     <p>Quantum and semiclassical transport in low-dimensional materials, strain engineering, carrier injection, and nanoscale electronic phenomena.</p>
-    <a href="/research/#1-quantum-and-nanoscale-electronic-transport">Learn more</a>
+    <a href="/research/#1-quantum-and-nanoscale-electronic-transport">Transport research</a>
   </div>
   <div class="lab-research-card">
     <h3>High-Performance Semiconductor Devices</h3>
     <p>Physics-based modeling of wide-bandgap devices, nonequilibrium carrier and phonon transport, RF performance, and reliability.</p>
-    <a href="/research/#2-high-performance-semiconductor-devices">Learn more</a>
+    <a href="/research/#2-high-performance-semiconductor-devices">Semiconductor device research</a>
   </div>
   <div class="lab-research-card">
     <h3>Ferroic Materials &amp; Emerging Memory</h3>
     <p>Polarization and magnetization dynamics, stochastic switching, and emerging devices for memory, logic, and unconventional computing.</p>
-    <a href="/research/#3-ferroic-materials-and-emerging-memory-devices">Learn more</a>
+    <a href="/research/#3-ferroic-materials-and-emerging-memory-devices">Ferroic materials and memory research</a>
   </div>
   <div class="lab-research-card">
     <h3>Multiscale Modeling &amp; Technology Co-Design</h3>
     <p>Predictive device simulation, compact modeling, scientific computing, and technology–device–circuit optimization.</p>
-    <a href="/research/#4-multiscale-modeling-and-technology-co-design">Learn more</a>
+    <a href="/research/#4-multiscale-modeling-and-technology-co-design">Multiscale modeling research</a>
   </div>
 </div>
 
