@@ -70,6 +70,8 @@ of the Rakheja Lab and its members.
 
 ## 2023
 
+- **Promotion and tenure:** Prof. Rakheja is promoted to Associate Professor with tenure in the Department of Electrical and Computer Engineering at the University of Illinois Urbana-Champaign, effective August 2023.
+  
 - **Intel Alumni Endowed Faculty Fellow:** Prof. Rakheja is
   named an Intel Alumni Endowed Faculty Fellow in Electrical
   and Computer Engineering.
