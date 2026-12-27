@@ -79,3 +79,35 @@ permalink: /
   University of Illinois Urbana-Champaign</p>
   <p><a href="mailto:rakheja@illinois.edu">Email</a> · <a href="https://ece.illinois.edu/about/directory/faculty/rakheja">University faculty profile</a></p>
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://shaloorakheja.github.io/#rakheja-lab",
+  "name": "Rakheja Lab",
+  "url": "https://shaloorakheja.github.io/",
+  "description": "Academic research group specializing in computational electronics, semiconductor device physics, and multiscale modeling at the University of Illinois Urbana-Champaign.",
+  "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Illinois Urbana-Champaign",
+    "url": "https://illinois.edu/"
+  },
+  "member": {
+    "@type": "Person",
+    "@id": "https://shaloorakheja.github.io/people/#principal-investigator",
+    "name": "Shaloo Rakheja"
+  },
+  "knowsAbout": [
+    "Computational Electronics",
+    "Semiconductor Physics",
+    "Quantum and Semiclassical Transport",
+    "Emerging Electronic Materials",
+    "High-Performance Semiconductor Devices",
+    "Ferroic Materials and Emerging Memory",
+    "Compact Modeling",
+    "Technology-Device-Circuit Co-Design",
+    "Energy-Efficient Computing"
+  ]
+}
+</script>
