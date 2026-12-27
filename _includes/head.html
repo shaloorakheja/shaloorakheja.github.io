@@ -12,4 +12,12 @@
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
     {%- include google-analytics.html -%}
   {%- endif -%}
+
+  <!-- Cloudflare Web Analytics -->
+  <script type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "e6373e17e9e94679bbc44e448cd4cc0a"}'>
+  </script>
+  <!-- End Cloudflare Web Analytics -->
+
 </head>
