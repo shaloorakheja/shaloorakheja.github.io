@@ -29,17 +29,17 @@ permalink: /
       <strong>Microscopic materials physics</strong>
       <span>Electronic structure · Scattering · Ferroic phenomena</span>
     </div>
-    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <span class="lab-method-arrow" aria-hidden="true">↕</span>
     <div class="lab-method-step">
       <strong>Transport &amp; device physics</strong>
       <span>Quantum transport · Kinetic modeling · Electrothermal physics</span>
     </div>
-    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <span class="lab-method-arrow" aria-hidden="true">↕</span>
     <div class="lab-method-step">
       <strong>Predictive device modeling</strong>
       <span>Multiphysics simulation · Compact models</span>
     </div>
-    <span class="lab-method-arrow" aria-hidden="true">↓</span>
+    <span class="lab-method-arrow" aria-hidden="true">↕</span>
     <div class="lab-method-step">
       <strong>Technology–device–circuit co-design</strong>
       <span>Performance · Energy efficiency · Emerging functionality</span>
